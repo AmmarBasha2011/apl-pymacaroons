@@ -1,20 +1,20 @@
 {
-  "name": "pymacaroons",
-  "package": "pymacaroons",
-  "version": "1.0.0",
-  "title": "مكتبة pymacaroons — مكتبة pymacaroons للغة APL للغة APL",
-  "description": "مكتبة pymacaroons للغة APL. كلمات عربية للغة APL تلف حزمة pymacaroons.",
-  "entry": "pymacaroons_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pymacaroons"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pymacaroons"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pymacaroons"
+ "name": "pymacaroons",
+ "package": "pymacaroons",
+ "version": "1.0.0",
+ "title": "مكتبة pymacaroons للغة APL",
+ "description": "مكتبة pymacaroons للغة APL. كلمات عربية للغة APL تلف حزمة pymacaroons.",
+ "entry": "pymacaroons_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pymacaroons"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pymacaroons"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pymacaroons"
 }
