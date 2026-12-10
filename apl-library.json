@@ -3,7 +3,7 @@
  "package": "pymacaroons",
  "version": "1.0.0",
  "title": "مكتبة pymacaroons للغة APL",
- "description": "مكتبة pymacaroons للغة APL. كلمات عربية للغة APL تلف حزمة pymacaroons.",
+ "description": "بناء رموز ماكارون وتحقّقها بأسماء عربية: التوقيعات والربط.",
  "entry": "pymacaroons_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
